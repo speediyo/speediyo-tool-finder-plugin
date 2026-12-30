@@ -21,5 +21,9 @@
     "image tools",
     "freelancers",
     "contact companies"
-  ]
+  ],
+  "homepage": "https://tools.speediyo.com/docs",
+  "documentationUrl": "https://tools.speediyo.com/docs",
+  "supportUrl": "mailto:connect@speediyo.com",
+  "repository": "https://github.com/speediyo/speediyo-tool-finder-plugin"
 }
