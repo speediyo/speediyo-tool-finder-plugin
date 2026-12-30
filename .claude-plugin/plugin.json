@@ -1,7 +1,7 @@
 {
   "name": "speediyo-tool-finder",
   "displayName": "Speediyo Tool Finder",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Finds connectors and plugins listed in Anthropic's Claude directory, both Verified and Community, including many that Claude's built-in search doesn't return. Claude suggests the ones that fit as options for you to add.",
   "author": {
     "name": "Speediyo",
