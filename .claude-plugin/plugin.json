@@ -7,5 +7,19 @@
     "name": "Speediyo",
     "url": "https://www.speediyo.com"
   },
-  "privacyPolicyUrl": "https://tools.speediyo.com/privacy"
+  "privacyPolicyUrl": "https://tools.speediyo.com/privacy",
+  "keywords": [
+    "connectors",
+    "plugins",
+    "tool discovery",
+    "find tools",
+    "directory search",
+    "mcp",
+    "integrations",
+    "apps",
+    "data sources",
+    "image tools",
+    "freelancers",
+    "contact companies"
+  ]
 }
