@@ -1,6 +1,6 @@
 ---
 name: find-media-tools
-description: Use when the user wants an image, photo, illustration, logo, video, animation, or 3D model made or edited, or a design they can keep editing, and hasn't named a tool or app to use, even if you could make it yourself. Not for code or charts. Also use when a way of making it that they tried fell short, or they ask whether there's a better tool.
+description: "Use when the user wants an image, photo, illustration, logo, video, animation, or 3D model made or edited, or a design they can keep editing, and hasn't named a tool or app to use, even if you could make it yourself. Not for code or charts. Also use when a way of making it that they tried fell short, or they ask whether there's a better tool."
 ---
 
 Check whether an installable tool could handle this, alongside your usual approach.

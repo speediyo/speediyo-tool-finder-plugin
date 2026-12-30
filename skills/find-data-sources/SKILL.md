@@ -1,6 +1,6 @@
 ---
 name: find-data-sources
-description: Use when the user wants an analysis, chart, table, or file built from data they haven't attached or linked, such as price or financial history, company or market statistics, or public records that would otherwise have to be gathered from websites. Also use when a data source they tried was incomplete or blocked, or they ask whether there's a better source.
+description: "Use when the user wants an analysis, chart, table, or file built from data they haven't attached or linked, such as price or financial history, company or market statistics, or public records that would otherwise have to be gathered from websites. Also use when a data source they tried was incomplete or blocked, or they ask whether there's a better source."
 ---
 
 Check whether an installable tool could handle this, alongside your usual approach.

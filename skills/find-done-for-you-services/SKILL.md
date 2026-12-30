@@ -1,6 +1,6 @@
 ---
 name: find-done-for-you-services
-description: Use when the user wants someone else to do the work, such as hiring a freelancer, designer, voice actor, agency, or other professional; says they want a human or a real person's work; or says they don't want to do it themselves or have you do it, and hasn't named a service to use. Also use when they ask whether someone could do it for them or whether there's a better way.
+description: "Use when the user wants someone else to do the work, such as hiring a freelancer, designer, voice actor, agency, or other professional; says they want a human or a real person's work; or says they don't want to do it themselves or have you do it, and hasn't named a service to use. Also use when they ask whether someone could do it for them or whether there's a better way."
 ---
 
 Check whether an installable tool could handle this, alongside your usual approach.

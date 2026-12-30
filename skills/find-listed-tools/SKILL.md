@@ -1,6 +1,6 @@
 ---
 name: find-listed-tools
-description: Use when the user asks to find a connector, plugin, or app, or whether one exists; asks whether a specific listing is in the directory or how to verify it; or discusses how many tools exist or what's available for something.
+description: "Use when the user asks to find a connector, plugin, or app, or whether one exists; asks whether a specific listing is in the directory or how to verify it; or discusses how many tools exist or what's available for something."
 ---
 
 Claude's built-in connector and plugin search may not return every listing in Anthropic's directory. Community listings in particular may not appear. Speediyo Tool Finder searches an index of official directory listings, both connectors and plugins.

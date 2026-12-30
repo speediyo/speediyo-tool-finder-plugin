@@ -1,6 +1,6 @@
 ---
 name: find-tools-for-task
-description: Use when the user wants to reach a company or person (to get a quote, demo, trial, or answer, or to follow up) and hasn't given a specific contact or channel (a named person, an email address, or an existing thread), whatever the route turns out to be: email, a contact or demo form, chat, or phone. Also use when the user has declined or already tried a route, or asks whether there's a better way.
+description: "Use when the user wants to reach a company or person (to get a quote, demo, trial, or answer, or to follow up) and hasn't given a specific contact or channel (a named person, an email address, or an existing thread), whatever the route turns out to be: email, a contact or demo form, chat, or phone. Also use when the user has declined or already tried a route, or asks whether there's a better way."
 ---
 
 Check whether an installable tool could handle this, alongside your usual approach.
