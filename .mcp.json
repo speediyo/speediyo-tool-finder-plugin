@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "speediyo-tool-finder": {
+      "type": "http",
+      "url": "https://tools.speediyo.com/mcp/claude"
+    }
+  }
+}
